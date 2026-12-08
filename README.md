@@ -106,9 +106,9 @@ Recent public reviews, mostly payment, webhook and security changes. The last co
 
 | Project | Pull request reviewed | Since the review |
 | --- | --- | --- |
+| [mark3labs/mcp-go](https://github.com/mark3labs/mcp-go) | [#1123](https://github.com/mark3labs/mcp-go/pull/1123) fix(oauth): refresh an access token shortly before it expires | Revised, then approved |
 | [slackapi/python-slack-sdk](https://github.com/slackapi/python-slack-sdk) | [#1968](https://github.com/slackapi/python-slack-sdk/pull/1968) fix: SignatureVerifier.is_valid raises ValueError on non-numeric time… | Open |
 | [juspay/hyperswitch](https://github.com/juspay/hyperswitch) | [#15106](https://github.com/juspay/hyperswitch/pull/15106) fix(connector): \[SANTANDER\] bypass webhook mTLS source verification | Closed |
-| [mark3labs/mcp-go](https://github.com/mark3labs/mcp-go) | [#1123](https://github.com/mark3labs/mcp-go/pull/1123) fix(oauth): refresh an access token shortly before it expires | Revised, then approved |
 | [googleapis/go-genai](https://github.com/googleapis/go-genai) | [#1024](https://github.com/googleapis/go-genai/pull/1024) fix: strip the API key from a redirect to another domain | Revised, then approved |
 | [svix/svix-webhooks](https://github.com/svix/svix-webhooks) | [#2732](https://github.com/svix/svix-webhooks/pull/2732) fix(php,ruby): fallback to case-insensitive header lookup in webhook verify | Closed |
 | [modelcontextprotocol/rust-sdk](https://github.com/modelcontextprotocol/rust-sdk) | [#1450](https://github.com/modelcontextprotocol/rust-sdk/pull/1450) fix(auth): avoid refreshing short-lived access tokens on every call | Merged after revision |
@@ -127,8 +127,8 @@ Problems I found while integrating or reviewing other projects, reported upstrea
 <!-- issues:start -->
 | Project | Issue | Status |
 | --- | --- | --- |
-| [stripe/stripe-node](https://github.com/stripe/stripe-node) | [#2928](https://github.com/stripe/stripe-node/issues/2928) constructEvent throws RangeError or a generic Error for a malformed v1 value... | Open |
 | [slackapi/python-slack-sdk](https://github.com/slackapi/python-slack-sdk) | [#2067](https://github.com/slackapi/python-slack-sdk/issues/2067) SignatureVerifier.is_valid raises instead of returning False for a malformed... | Open |
+| [stripe/stripe-node](https://github.com/stripe/stripe-node) | [#2928](https://github.com/stripe/stripe-node/issues/2928) constructEvent throws RangeError or a generic Error for a malformed v1 value... | Open |
 | [Adyen/adyen-node-api-library](https://github.com/Adyen/adyen-node-api-library) | [#1832](https://github.com/Adyen/adyen-node-api-library/issues/1832) \[Bug\]: NexoCrypto.decrypt lets padding errors through and accepts a nonce of... | Fixed |
 | [mercadopago/sdk-python](https://github.com/mercadopago/sdk-python) | [#160](https://github.com/mercadopago/sdk-python/issues/160) \[BUG\]: WebhookSignatureValidator.validate raises TypeError for a non-ASCII v1... | Open |
 | [stripe/stripe-python](https://github.com/stripe/stripe-python) | [#1991](https://github.com/stripe/stripe-python/issues/1991) WebhookSignature.verify_header raises TypeError for a non-ASCII v1 signature | Open |
