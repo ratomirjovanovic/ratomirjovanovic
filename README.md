@@ -102,11 +102,11 @@ Official client libraries for the [Payshen](https://www.payshen.com) payment orc
 Recent public reviews, mostly payment, webhook and security changes. The last column shows what GitHub recorded after the review: whether the author pushed changes, whether I approved, and whether the pull request was merged.
 
 <!-- reviews:start -->
-<sub>25 pull requests in 21 projects · 15 revised by their authors after the review · 10 merged</sub>
+<sub>25 pull requests in 21 projects · 15 revised by their authors after the review · 11 merged</sub>
 
 | Project | Pull request reviewed | Since the review |
 | --- | --- | --- |
-| [mark3labs/mcp-go](https://github.com/mark3labs/mcp-go) | [#1123](https://github.com/mark3labs/mcp-go/pull/1123) fix(oauth): refresh an access token shortly before it expires | Revised, then approved |
+| [mark3labs/mcp-go](https://github.com/mark3labs/mcp-go) | [#1123](https://github.com/mark3labs/mcp-go/pull/1123) fix(oauth): refresh an access token shortly before it expires | Merged after revision |
 | [slackapi/python-slack-sdk](https://github.com/slackapi/python-slack-sdk) | [#1968](https://github.com/slackapi/python-slack-sdk/pull/1968) fix: SignatureVerifier.is_valid raises ValueError on non-numeric time… | Open |
 | [juspay/hyperswitch](https://github.com/juspay/hyperswitch) | [#15106](https://github.com/juspay/hyperswitch/pull/15106) fix(connector): \[SANTANDER\] bypass webhook mTLS source verification | Closed |
 | [googleapis/go-genai](https://github.com/googleapis/go-genai) | [#1024](https://github.com/googleapis/go-genai/pull/1024) fix: strip the API key from a redirect to another domain | Revised, then approved |
@@ -127,7 +127,8 @@ Problems I found while integrating or reviewing other projects, reported upstrea
 <!-- issues:start -->
 | Project | Issue | Status |
 | --- | --- | --- |
-| [slackapi/python-slack-sdk](https://github.com/slackapi/python-slack-sdk) | [#2067](https://github.com/slackapi/python-slack-sdk/issues/2067) SignatureVerifier.is_valid raises instead of returning False for a malformed... | Open |
+| [gocardless/gocardless-pro-python](https://github.com/gocardless/gocardless-pro-python) | [#203](https://github.com/gocardless/gocardless-pro-python/issues/203) webhooks.parse accepts an empty webhook secret, and a missing Webhook-Signatu... | Fixed |
+| [slackapi/python-slack-sdk](https://github.com/slackapi/python-slack-sdk) | [#2067](https://github.com/slackapi/python-slack-sdk/issues/2067) SignatureVerifier.is_valid raises instead of returning False for a malformed... | Fixed |
 | [stripe/stripe-node](https://github.com/stripe/stripe-node) | [#2928](https://github.com/stripe/stripe-node/issues/2928) constructEvent throws RangeError or a generic Error for a malformed v1 value... | Open |
 | [Adyen/adyen-node-api-library](https://github.com/Adyen/adyen-node-api-library) | [#1832](https://github.com/Adyen/adyen-node-api-library/issues/1832) \[Bug\]: NexoCrypto.decrypt lets padding errors through and accepts a nonce of... | Fixed |
 | [mercadopago/sdk-python](https://github.com/mercadopago/sdk-python) | [#160](https://github.com/mercadopago/sdk-python/issues/160) \[BUG\]: WebhookSignatureValidator.validate raises TypeError for a non-ASCII v1... | Open |
@@ -138,7 +139,6 @@ Problems I found while integrating or reviewing other projects, reported upstrea
 | [payloadcms/payload](https://github.com/payloadcms/payload) | [#19055](https://github.com/payloadcms/payload/issues/19055) plugin-ecommerce: restore the Stripe cart drift check with a metadata digest,... | Open |
 | [modelcontextprotocol/rust-sdk](https://github.com/modelcontextprotocol/rust-sdk) | [#1442](https://github.com/modelcontextprotocol/rust-sdk/issues/1442) auth: tokens that live 30s or less are refreshed on every request | Fixed |
 | [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp) | [#6511](https://github.com/PrefectHQ/fastmcp/issues/6511) JWTVerifier accepts a token whose nbf is in the future | Fixed |
-| [gocardless/gocardless-pro-python](https://github.com/gocardless/gocardless-pro-python) | [#203](https://github.com/gocardless/gocardless-pro-python/issues/203) webhooks.parse accepts an empty webhook secret, and a missing Webhook-Signatu... | Open |
 | [mercadopago/sdk-python](https://github.com/mercadopago/sdk-python) | [#159](https://github.com/mercadopago/sdk-python/issues/159) \[BUG\]: tolerance_seconds rejects every Orders API notification (ts in millise... | Open |
 | [mercadopago/sdk-nodejs](https://github.com/mercadopago/sdk-nodejs) | [#492](https://github.com/mercadopago/sdk-nodejs/issues/492) \[BUG\]: toleranceSeconds rejects every Orders API notification (ts in millisec... | Open |
 | [golang/go](https://github.com/golang/go) | [#82658](https://github.com/golang/go/issues/82658) x/oauth2: DeviceAccessToken panics on a negative or very large interval | Fixed |
